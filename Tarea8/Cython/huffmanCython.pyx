@@ -127,7 +127,6 @@ cdef void guardar_texto(string texto, unordered_map[char, string]& codigos, MinN
     print("Guardando archivo extensión .bin .")
 
 
-
 cpdef void codificar_huffman(str texto_py):
     cdef string texto = texto_py.encode('utf-8')
     cdef unordered_map[char, unsigned int] frecuencia_mapa
@@ -136,7 +135,6 @@ cpdef void codificar_huffman(str texto_py):
     for c in texto:
         frecuencia_mapa[c] += 1
 
-    # Nota: Cython requiere declarar el priority_queue con sus 3 parámetros plantilla
     cdef HuffmanMinHeap min_heap
 
     cdef char clave_char

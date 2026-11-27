@@ -1,4 +1,4 @@
-# Tarea 6 Codificación huffman
+# Tarea 8 Codificación huffman(Cython)
 
 La codificación hoffman es un algoritmo utilizado para la compresion de datos.
 
@@ -153,6 +153,47 @@ Al codificar en un archivo binario se puede ver que hubo una compresion der arch
 
 ![alt text](imagenes/compresion.png)
 
+# Cython
+
+Cython es una herramienta que actua como traductor entre el lenguaje python y C o C++. Permite escribir código muy similar a python añadiendo elementos de C.
+
+Se sabe que python es un lenguaje dinamicamente tipado, es decir al ejecutar el programa, el interprete comprueba el tipo de dato que se utiliza por lo que toma tiempo. Lo que nos permite Cython es especificar **explicitamente** el tipo de dato, es decir al compilar el codigo ya se sabe que tipo de dato, genrando un codigo más eficiente sin necesitar estas comprobaciones previas de tipo.
+
+Ademas evita el **GIL** (Global Interpeter Lock), mecanismo de python de trabajar con un solo hilo de ejecución.
+
+Con Cython podermos utilizar directamente funciones y estructuras de bibliotecas de C/C++.
+
+En Cython se utilizan palabras claves como cdef (variables y funciones de C, no visibles desde python), y cpdef ( para funciones de C que tambien son disponibles como funciones normales de python) 
+
+
+Estructura de carpeta 
+
+Cython 
+    - huffmanCython.cpp
+    - huffmanCython.pyx
+    - main.py
+    - setup.py
+
+Se generá la version de Cython tomando como referencia el archivo de C++ huffmanCython.cpp, pasarlo al archivo huffmanCython.pyx con los respectivos cambios.
+
+Se genera un archivo de compilación llamado setup.py, En donde se utilizará la biblioteca Setuptools.
+
+Compilamos el código, 
+
+## Compilación 
+
+```bash
+$ python3 ./Cython/setup.py build_ext --inplace 
+```
+- build_text comando para constriuir modulos de extensión.
+
+- --inplace Coloca el modulo compilado .so en el directorio actual.
+
+Despues ejecutamos el archivo main.py, obteniendo la ejecución del programa de huffman
+
+```bash
+$ python3 ./Cython/main.py
+```
 
 
 
@@ -160,3 +201,5 @@ Al codificar en un archivo binario se puede ver que hubo una compresion der arch
 # Bibliografía
 
 https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/
+
+https://codigonautas.com/que-es-cython-como-usarlo/

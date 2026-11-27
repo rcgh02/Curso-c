@@ -157,9 +157,9 @@ Al codificar en un archivo binario se puede ver que hubo una compresion der arch
 
 Cython es una herramienta que actua como traductor entre el lenguaje python y C o C++. Permite escribir código muy similar a python añadiendo elementos de C.
 
-Se sabe que python es un lenguaje dinamicamente tipado, es decir al ejecutar el programa, el interprete comprueba el tipo de dato que se utiliza por lo que toma tiempo. Lo que nos permite Cython es especificar **explicitamente** el tipo de dato, es decir al compilar el codigo ya se sabe que tipo de dato, genrando un codigo más eficiente sin necesitar estas comprobaciones previas de tipo.
+Se sabe que python es un lenguaje dinamicamente tipado, es decir al ejecutar el programa, el interprete comprueba el tipo de dato que se utiliza por lo que esto toma más tiempo. Lo que nos permite Cython es especificar **explicitamente** el tipo de dato, es decir al compilar el codigo ya se sabe que tipo de dato, genrando un codigo más eficiente sin necesitar estas comprobaciones previas de tipo.
 
-Ademas evita el **GIL** (Global Interpeter Lock), mecanismo de python de trabajar con un solo hilo de ejecución.
+Ademas evita el **GIL** (Global Interpeter Lock), mecanismo de python que solo utiliza solo un hilo de ejecución.
 
 Con Cython podermos utilizar directamente funciones y estructuras de bibliotecas de C/C++.
 

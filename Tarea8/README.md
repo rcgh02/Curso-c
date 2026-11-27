@@ -169,10 +169,10 @@ En Cython se utilizan palabras claves como cdef (variables y funciones de C, no 
 Estructura de carpeta 
 
 Cython 
-    - huffmanCython.cpp
-    - huffmanCython.pyx
-    - main.py
-    - setup.py
+- huffmanCython.cpp
+- huffmanCython.pyx
+- main.py
+- setup.py
 
 Se generá la version de Cython tomando como referencia el archivo de C++ huffmanCython.cpp, pasarlo al archivo huffmanCython.pyx con los respectivos cambios.
 
